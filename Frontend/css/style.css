@@ -1,0 +1,104 @@
+/* SPARK 2027: tokens, base, nav, hero, journey, contact, footer, responsive */
+
+/* ---------- Tokens ---------- */
+:root{
+  --black:#000; --purple:#8b3dff; --green:#35d07f; --silver:#d6dae2; --mute:#9a9fae;
+  --display:'Orbitron',system-ui,sans-serif; --body:'Montserrat',system-ui,sans-serif;
+}
+/* ---------- Base ---------- */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--black);color:var(--silver);font:400 16px/1.65 var(--body);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.1}
+h2{font-size:clamp(1.8rem,5vw,3.2rem);margin-bottom:2rem}
+section:not(.hero){padding:110px 6vw;max-width:1280px;margin:auto}
+
+/* ---------- Navigation ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 4vw;background:#000;border-bottom:1px solid #8b3dff40}
+.logos{display:flex;align-items:center;gap:18px}
+.logos img{height:46px;width:auto;display:block}
+nav{display:flex;gap:2rem;font-weight:600}
+nav a:hover{color:var(--green)}
+.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.burger i{display:block;width:24px;height:2px;margin:5px;background:var(--silver)}
+
+/* White outline so the black Student Branch logo stays visible on the black bar */
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 20px 60px;overflow:hidden}
+#canopy{position:fixed;top:0;left:0;z-index:-1;width:100%;height:100vh;height:100lvh;pointer-events:none;transition:opacity .4s}
+.hero-body{position:relative;width:100%;max-width:860px;text-shadow:0 0 12px #000,0 0 30px #000}
+/* Logo animation: "screen" makes its black background disappear into the canopy */
+.logo-anim{mix-blend-mode:screen;margin-bottom:.5rem}
+.logo-anim video{display:block;width:100%;height:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hero-body>p{max-width:600px;margin-inline:auto}
+.date{font-weight:600;margin:1.2rem 0}
+.count{display:flex;justify-content:center;gap:clamp(8px,2vw,18px);margin-bottom:2rem}
+.count div{width:clamp(68px,18vw,104px);padding:12px 0;background:#000b;border:1px solid #d6dae233;border-bottom:3px solid var(--purple)}
+.count b{display:block;font:900 clamp(1.5rem,5vw,2.4rem)/1.2 var(--display);font-variant-numeric:tabular-nums}
+.count span{font-size:.75rem;color:var(--mute)}
+.ignite{display:inline-block;padding:14px 30px;font:600 .9rem var(--display);border:1.5px solid var(--green);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:.3s}
+.ignite:hover,.ignite:focus-visible{background:var(--green);color:#000;text-shadow:none}
+
+/* ---------- Journey: one card design, one accent colour per day ---------- */
+.spark{--accent:139,61,255}
+.sprint{--accent:53,208,127}
+.shine{--accent:214,218,226}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.day{position:relative;min-height:440px;padding:220px 28px 32px;text-align:center;border-radius:220px 220px 16px 16px;border:1px solid rgb(var(--accent));background:radial-gradient(circle at 50% 28%,rgba(var(--accent),.38),#0000 55%)}
+.day h3{font-size:2.4rem;margin:8px 0 12px}
+.when{font-size:.85rem;font-weight:600}
+.rings{position:absolute;top:60px;left:calc(50% - 60px);width:120px;height:120px;border-radius:50%;display:grid;place-items:center;font-size:3rem;border:1px solid rgb(var(--accent));box-shadow:0 0 0 18px rgba(var(--accent),.13),0 0 0 40px rgba(var(--accent),.07),0 0 60px rgb(var(--accent))}
+
+.rings svg{width:58px;height:58px;fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgb(var(--accent)))}
+
+/* ---------- Agenda: day tabs and timeline ---------- */
+section.agenda{max-width:900px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.tabs button{flex:1;min-width:180px;padding:14px;cursor:pointer;font:600 .9rem var(--display);color:var(--silver);background:none;border:1px solid #d6dae244;border-radius:40px 40px 8px 8px}
+.tabs button[aria-pressed=true]{background:var(--silver);border-color:var(--silver);color:#000}
+.plan h3{color:rgb(var(--accent));margin-bottom:20px}
+.plan[hidden]{display:none}
+.plan ol{list-style:none;border-left:2px solid rgba(var(--accent),.5)}
+.plan li{position:relative;display:flex;gap:24px;padding:14px 0 14px 28px;border-bottom:1px solid #d6dae21f}
+.plan li::before{content:"";position:absolute;left:-7px;top:21px;width:12px;height:12px;border-radius:50%;background:rgb(var(--accent));box-shadow:0 0 12px rgb(var(--accent))}
+.plan time{font:600 1rem var(--display);min-width:64px}
+
+/* ---------- Contact ---------- */
+.contact{text-align:center}
+.mail{display:inline-block;margin:2rem 0;font:600 clamp(1.1rem,4.5vw,2.4rem) var(--display);color:var(--green);border-bottom:2px solid var(--purple)}
+.social{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.social a{padding:10px 24px;border:1px solid #d6dae255;border-radius:99px}
+.social a:hover{border-color:var(--purple);box-shadow:0 0 20px #8b3dff88}
+
+/* ---------- Footer ---------- */
+footer{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding:60px 6vw 30px;border-top:1px solid #8b3dff66}
+footer img{width:200px;margin-bottom:12px}
+footer p{max-width:36ch;color:var(--mute)}
+footer h4{font-size:.95rem;margin-bottom:12px}
+footer div a{display:block;padding:3px 0;color:var(--mute)}
+footer div a:hover{color:var(--green)}
+footer small{grid-column:1/-1;color:var(--mute)}
+
+/* ---------- Responsive and motion ---------- */
+@media(max-width:860px){
+  .days,footer{grid-template-columns:1fr}
+  .burger{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#000;box-shadow:0 12px 24px #0008;padding:8px 6vw 18px}
+  nav.open{display:flex}
+  nav a{padding:12px 0}
+  .logos img{height:30px}.logos{gap:10px}.nav{padding-inline:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Agenda alignment: fixed time column, descriptions in a second column */
+.plan li{display:grid;grid-template-columns:160px 1fr;column-gap:24px;align-items:baseline}
+.plan time{white-space:nowrap}
+
+/* Phones: time on top, description underneath */
+@media(max-width:600px){
+  .plan li{grid-template-columns:1fr;row-gap:4px}
+}

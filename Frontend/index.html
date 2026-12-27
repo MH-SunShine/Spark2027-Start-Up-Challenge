@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPARK Start-Up Challenge 2027 | IEEE USTO</title>
+<meta name="description" content="Three days. One spark. Your startup. February 1–3, 2027.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<header class="nav">
+  <a class="logos" href="#home" aria-label="Home">
+    <img class="ent" src="assets/ent.png" alt="IEEE Entrepreneurship">
+    <img class="sb" src="assets/sb.png" alt="IEEE Student Branch USTO">
+    <img class="event" src="assets/spark.png" alt="SPARK Start-Up Challenge 2027">
+  </a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#journey">Journey</a><a href="#agenda">Agenda</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Background animation, fixed behind the whole page -->
+<canvas id="canopy" aria-hidden="true"></canvas>
+
+<main>
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="hero-body">
+    <h1 class="logo-anim">
+      <span class="sr">SPARK Start-Up Challenge 2027 by IEEE USTO</span>
+      <!-- Muted logo animation: plays once and holds on the full logo -->
+      <video id="logoAnim" src="assets/spark-anim.mp4" poster="assets/spark-poster.jpg" width="1280" height="480" autoplay muted playsinline preload="auto" aria-hidden="true"></video>
+    </h1>
+    <p>Three days. One spark. Your startup.<br>Bring your team and your prototype, sharpen your pitch and own the stage<br></p>
+    <p class="date"><time datetime="2027-02-01">February 1</time> to <time datetime="2027-02-03">3, 2027</time></p>
+    <div class="count" id="count" role="timer" aria-label="Time until the challenge starts">
+      <div><b data-u="d">00</b><span>days</span></div>
+      <div><b data-u="h">00</b><span>hours</span></div>
+      <div><b data-u="m">00</b><span>minutes</span></div>
+      <div><b data-u="s">00</b><span>seconds</span></div>
+    </div>
+    <a class="ignite" id="ignite" href="#journey">See the three days</a>
+  </div>
+</section>
+
+<!-- ========== EVENT JOURNEY ========== -->
+<section class="journey" id="journey">
+  <h2>Spark, sprint, shine</h2>
+  <div class="days">
+    <article class="day spark">
+      <div class="rings" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M9 15C3 10 6 3 12 3s9 7 3 12Z"/></svg></div>
+      <p class="when">Day 1, Monday February 1</p>
+      <h3>Spark</h3>
+      <p>Learn from talks and workshops, get inspired and meet the mentors, jury and other teams.</p>
+    </article>
+    <article class="day sprint">
+      <div class="rings" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2c5 4 5 10 3 15H9C7 12 7 6 12 2ZM9 13l-4 6 4-2M15 13l4 6-4-2M12 8v2M12 19v3"/></svg></div>
+      <p class="when">Day 2, Tuesday February 2</p>
+      <h3>Sprint</h3>
+      <p>04 hours to shape your story and rehearse with mentors. Then pitch your prototype to the jury.</p>
+    </article>
+    <article class="day shine">
+      <div class="rings" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0ZM7 6H3c0 4 2 5 4 5M17 6h4c0 4-2 5-4 5M12 14v5M8 20h8"/></svg></div>
+      <p class="when">Day 3, Wednesday February 3</p>
+      <h3>Shine</h3>
+      <p>Celebrate the work, announce the winners and meet the people who can help you take it further.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== AGENDA (proposed programme, edit times and sessions here) ========== -->
+<!-- ========== AGENDA ========== -->
+<section class="agenda" id="agenda">
+  <h2>Agenda</h2>
+  <p class="note">Provisional programme. Times may be adjusted.</p>
+  <div class="tabs" role="group" aria-label="Choose a day">
+    <button type="button" data-day="0" aria-pressed="true">Day 1: Spark</button>
+    <button type="button" data-day="1" aria-pressed="false">Day 2: Sprint</button>
+    <button type="button" data-day="2" aria-pressed="false">Day 3: Shine</button>
+  </div>
+
+  <div class="plan spark">
+    <h3>Monday February 1</h3>
+    <ol>
+      <li><time>09:00–11:00</time><span>Guest clubs and partners booths: interactive activities and discussions</span></li>
+      <li><time>11:00–11:30</time><span>Coffee break and Check-In</span></li>
+      <li><time>11:30–12:00</time><span>Official opening ceremony: welcome speech and introduction to SPARK</span></li>
+      <li><time>12:00–12:45</time><span>Talk 1: entrepreneurship, innovation and the founder experience</span></li>
+      <li><time>12:45–13:00</time><span>Interactive game and icebreaker</span></li>
+      <li><time>13:00–13:45</time><span>Talk 2: Testimonial - Second speaker’s experience and startup journey</span></li>
+      <li><time>13:45–14:15</time><span>Coffee break and networking</span></li>
+      <li><time>14:15–15:00</time><span>Games and audience activities</span></li>
+      <li><time>15:00–16:00</time><span>Open discussions, Q&amp;A and networking</span></li>
+      <li><time>16:00</time><span>End of Day 1</span></li>
+    </ol>
+  </div>
+
+  <div class="plan sprint">
+    <h3>Tuesday February 2</h3>
+    <ol>
+      <li><time>09:00–10:30</time><span>Workshop 1 - Mentor 1: pitch preparation, structure, storytelling and presentation skills</span></li>
+      <li><time>10:30–10:45</time><span>Coffee Break</span></li>
+      <li><time>10:45–12:15</time><span>Workshop 2 - Mentor 2: Business Model Canvas, value proposition, customer discovery and business development</span></li>
+      <li><time>12:15–13:00</time><span>Lunch break</span></li>
+      <li><time>13:00–16:00</time><span>Project development and slide preparation, with support from both mentors</span></li>
+      <li><time>From 16:00</time><span>Pitches to the jury, Q&amp;A and evaluation using a common scoring grid</span></li>
+      <li><time>After pitches</time><span>Jury deliberation and final ranking. Results are revealed on Day 3</span></li>
+    </ol>
+  </div>
+
+  <div class="plan shine">
+    <h3>Wednesday February 3</h3>
+    <ol>
+      <li><time>09:00–11:00</time><span>Guest clubs and partners booths: interactive activities and discussions</span></li>
+      <li><time>11:00–11:30</time><span>Audience welcome and Check-In</span></li>
+      <li><time>11:30–11:40</time><span>Closing ceremony: word from the SPARK organizing team</span></li>
+      <li><time>11:40–11:50</time><span>Event highlights and recap video</span></li>
+      <li><time>11:50–12:05</time><span>Organizers’ address: event review and thanks</span></li>
+      <li><time>12:05–13:05</time><span>Sponsors and partners talks</span></li>
+      <li><time>13:05–13:35</time><span>Coffee break and networking</span></li>
+      <li><time>13:35–14:15</time><span>Music, games and audience activities</span></li>
+      <li><time>14:15–14:25</time><span>Audience Favorite announcement</span></li>
+      <li><time>14:25–14:35</time><span>Third place announcement</span></li>
+      <li><time>14:35–14:45</time><span>Second place announcement</span></li>
+      <li><time>14:45–15:00</time><span>First place announcement: the winning team, representing IEEE USTO at the national IEEE Algeria Section competition</span></li>
+      <li><time>15:00–15:30</time><span>Prizes, certificates and official photos</span></li>
+      <li><time>15:30–16:00</time><span>Closing remarks and official close of SPARK 2027</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <h2>Contact us</h2>
+  <p>Questions about teams, mentoring or sponsorship? Write to us.</p>
+  <!-- TODO: replace with the official email and social URLs -->
+  <a class="mail" href="mailto:ieee.student.branch.usto@gmail.com">ieee.student.branch.usto@gmail.com</a>
+  <p class="social"><a href="https://www.instagram.com/ieee_usto/">Instagram</a><a href="https://web.facebook.com/profile.php?id=61573136434251">Facebook</a><a href="https://www.linkedin.com/company/ieee-sb-usto/home/">LinkedIn</a></p>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div><img src="assets/spark.png" alt="SPARK"><p>A three-day startup challenge by IEEE Entrepreneurship and IEEE Student Branch USTO. #SparkUSTO</p></div>
+  <div><h4>Explore</h4><a href="#home">Home</a><a href="#journey">Journey</a><a href="#agenda">Agenda</a><a href="#contact">Contact us</a></div>
+  <div><h4>Follow</h4><a href="https://www.instagram.com/ieee_usto/">Instagram</a><a href="https://web.facebook.com/profile.php?id=61573136434251">Facebook</a><a href="https://www.linkedin.com/company/ieee-sb-usto/home/">LinkedIn</a></div>
+  <div><h4>Get in touch</h4><a href="mailto:ieee.student.branch.usto@gmail.com">ieee.student.branch.usto@gmail.com</a></div>
+  <small>© 2027 IEEE Student Branch USTO. All rights reserved.</small>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
